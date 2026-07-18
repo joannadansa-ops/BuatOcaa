@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Ocaa ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div id="stars"></div>
+    <div id="moon"></div>
+    <canvas id="particles"></canvas>
+    <!-- Musik -->
+    <audio id="bgMusic" loop>
+        <source src="assets/music/Pendampingmu.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Opening -->
+    <section id="opening">
+
+        <div class="opening-content">
+
+            <p class="intro">Ada seseorang...</p>
+
+            <p class="intro delay1">
+                Yang sudah menyiapkan sesuatu...
+            </p>
+
+            <p class="intro delay2">
+                Khusus untukmu...
+            </p>
+
+            <button id="startBtn">
+                🎁 Mulai Perjalanan
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Hero -->
+    <section id="hero" class="hidden">
+
+        <h3>A Little Gift</h3>
+
+        <h1>Ocaa ❤️</h1>
+
+        <p class="date">
+            20 Juli 2026
+        </p>
+
+        <p class="subtitle">
+            Dariku seseorang yang selalu mencintaimu.
+        </p>
+
+        <button id="nextStory">
+    Lanjut ❤️
+</button>
+
+    </section>
+<!-- ================= AMPLOP ================= -->
+
+<section id="letter-intro">
+
+    <h2>💌 Sebuah Surat Untukmu</h2>
+
+    <p>
+        Aku menulis ini dengan tulus.
+    </p>
+
+    <button id="openLetter">
+        Buka Surat ❤️
+    </button>
+
+</section>
+
+<section id="letter-section" class="hidden">
+
+    <div class="letter-card">
+
+        <h2>Untuk Ocaa ❤️</h2>
+
+        <p id="typingText"></p>
+
+    </div>
+
+</section>
+
+
+    <!-- Timeline -->
+    <section id="timeline">
+
+        <h2>Perjalanan Kita</h2>
+
+        <div class="card">
+
+            <img src="assets/photos/awal.jpg" alt="Awal">
+
+            <h3>Awal Cerita Kita</h3>
+
+            <p>
+                Dari sinilah semuanya dimulai.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="assets/photos/bersama.jpg" alt="Bersama">
+
+            <h3>Kenangan Favorit</h3>
+
+            <p>
+                Salah satu momen favoritku bersamamu.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="assets/photos/bersama2.jpg" alt="Bersama">
+
+            <h3>Masih Tentang Kita</h3>
+
+            <p>
+                Semoga akan ada banyak momen indah lainnya.
+            </p>
+
+        </div>
+        <div style="text-align:center; margin-top:60px;">
+    <button id="toGallery">
+        🖼️ Lihat Galeri
+    </button>
+</div>
+    </section>
+
+    <!-- Galeri -->
+
+    <section id="gallery">
+
+        <h2>Ocaa yang Selalu Cantik ❤️</h2>
+
+        <div class="gallery-grid">
+
+            <img src="assets/photos/ocaa.jpg">
+
+            <img src="assets/photos/ocaa2.jpg">
+
+            <img src="assets/photos/ocaa3.jpg">
+
+            <img src="assets/photos/ocaa4.jpg">
+
+            <img src="assets/photos/ocaa5.jpg">
+
+        </div>
+        <div style="text-align:center; margin-top:60px;">
+    <button id="toEnding">
+        ❤️ Ucapan Terakhir
+    </button>
+    <div id="lightbox">
+    <span id="closeLightbox">&times;</span>
+    <img id="lightboxImg" src="" alt="">
+</div>
+</div>
+    </section>
+
+
+    <!-- Penutup -->
+
+   <section id="ending">
+
+<h2>Happy Birthday ❤️</h2>
+
+<p>
+
+Semoga semua impianmu perlahan menjadi kenyataan.
+
+<br><br>
+
+Semoga setiap langkahmu dipenuhi kebahagiaan.
+
+<br><br>
+
+Semoga kamu selalu dikelilingi orang-orang yang menyayangimu.
+
+<br><br>
+
+Terima kasih karena tanpa sadar kamu telah menjadi salah satu alasan aku tersenyum setiap hari.
+
+<br><br>
+
+Semoga saja hadiah kecil ini bisa membuatmu tersenyum walaupun hanya sebentar.
+
+</p>
+
+<h3>
+
+Happy Birthday, Ocaa ❤️
+
+</h3>
+
+<p style="margin-top:25px;opacity:.7;">
+
+Made with ❤️ just for you.
+
+</p>
+
+</section>
+<!-- LIGHTBOX -->
+
+<div id="lightbox">
+
+    <span id="closeLightbox">&times;</span>
+
+    <img id="lightboxImg">
+
+</div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

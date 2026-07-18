@@ -1,0 +1,970 @@
+/* =====================================================
+   HAPPY BIRTHDAY OCAA
+   STYLE.CSS
+   PART 1 / 3
+===================================================== */
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#050816;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ===========================
+   GLOBAL
+=========================== */
+
+section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:80px 10%;
+    position:relative;
+}
+
+.hidden{
+    display:none;
+}
+
+button{
+
+    padding:18px 55px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(45deg,#ff5d9e,#ff8ec2);
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:0 10px 30px rgba(255,105,180,.35);
+
+}
+
+button:hover{
+
+    transform:translateY(-3px) scale(1.05);
+
+    box-shadow:0 15px 40px rgba(255,105,180,.55);
+
+}
+
+/* ===========================
+   BACKGROUND
+=========================== */
+
+#stars{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-3;
+
+    background:
+
+    radial-gradient(white 1px,transparent 1px),
+
+    radial-gradient(rgba(255,255,255,.45) 1px,transparent 1px);
+
+    background-size:80px 80px,140px 140px;
+
+    animation:starsMove 90s linear infinite;
+
+}
+
+@keyframes starsMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-800px);
+
+    }
+
+}
+
+#moon{
+
+    position:fixed;
+
+    right:120px;
+
+    top:90px;
+
+    width:180px;
+
+    height:180px;
+
+    border-radius:50%;
+
+    background:radial-gradient(circle at 30% 30%,#fff,#ddd,#bbb);
+
+    box-shadow:
+
+    0 0 70px #fff,
+
+    0 0 140px rgba(255,255,255,.35);
+
+    z-index:-2;
+
+}
+
+/* ===========================
+   OPENING
+=========================== */
+
+#opening{
+
+    text-align:center;
+
+}
+
+.opening-content{
+
+    max-width:750px;
+
+}
+
+.intro{
+
+    font-size:34px;
+
+    margin:25px 0;
+
+    opacity:0;
+
+    animation:fadeText 2s forwards;
+
+}
+
+.delay1{
+
+    animation-delay:2s;
+
+}
+
+.delay2{
+
+    animation-delay:4s;
+
+}
+
+@keyframes fadeText{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+#hero{
+
+    text-align:center;
+
+}
+
+#hero h3{
+
+    font-size:28px;
+
+    letter-spacing:4px;
+
+    margin-bottom:20px;
+
+}
+
+#hero h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:110px;
+
+    color:#ffd8ea;
+
+    text-shadow:0 0 30px hotpink;
+
+}
+
+.date{
+
+    margin-top:20px;
+
+    font-size:24px;
+
+}
+
+.subtitle{
+
+    margin-top:18px;
+
+    font-size:22px;
+
+    opacity:.85;
+
+}
+
+#nextStory{
+
+    margin-top:55px;
+
+}
+
+/* FOTO HERO */
+
+#heroPhoto{
+
+    width:240px;
+
+    height:240px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    margin:35px auto;
+
+    display:block;
+
+    border:6px solid white;
+
+    box-shadow:
+
+    0 0 35px hotpink;
+
+    transition:1s;
+
+}/* =====================================================
+   HAPPY BIRTHDAY OCAA
+   STYLE.CSS
+   PART 2 / 3
+===================================================== */
+
+/* ===========================
+   LETTER INTRO
+=========================== */
+
+#letter-intro{
+
+    text-align:center;
+
+}
+
+#letter-intro h2{
+
+    font-size:52px;
+
+    margin-bottom:20px;
+
+}
+
+#letter-intro p{
+
+    font-size:22px;
+
+    opacity:.85;
+
+    margin-bottom:45px;
+
+}
+
+#openLetter{
+
+    margin-top:20px;
+
+}
+
+/* ===========================
+   LETTER
+=========================== */
+
+#letter-section{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.letter-card{
+
+    width:900px;
+
+    max-width:95%;
+
+    background:#fff8ef;
+
+    color:#333;
+
+    border-radius:22px;
+
+    padding:60px;
+
+    box-shadow:
+
+    0 20px 60px rgba(0,0,0,.35);
+
+}
+
+.letter-card h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:60px;
+
+    color:#ff4f87;
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+#typingText{
+
+    white-space:pre-wrap;
+
+    line-height:2;
+
+    font-size:22px;
+
+}
+
+#nextBtn{
+
+    display:block;
+
+    margin:45px auto 0;
+
+}
+
+/* ===========================
+   TIMELINE
+=========================== */
+
+#timeline h2{
+
+    font-size:48px;
+
+    margin-bottom:60px;
+
+}
+
+.card{
+
+    width:900px;
+
+    max-width:95%;
+
+    margin:35px auto;
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+
+    0 20px 45px rgba(0,0,0,.35);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:
+
+    translateY(-10px)
+
+    scale(1.02);
+
+}
+
+.card img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+.card h3{
+
+    margin:25px;
+
+    font-size:30px;
+
+}
+
+.card p{
+
+    margin:0 25px 30px;
+
+    line-height:1.9;
+
+    opacity:.9;
+
+}
+
+#toGallery{
+
+    margin-top:60px;
+
+}
+
+/* ===========================
+   GALLERY
+=========================== */
+
+#gallery h2{
+
+    font-size:48px;
+
+    margin-bottom:60px;
+
+}
+
+.gallery-grid{
+
+    width:100%;
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+.gallery-grid img{
+
+    width:100%;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    transition:.45s;
+
+    box-shadow:
+
+    0 18px 40px rgba(0,0,0,.35);
+
+}
+
+.gallery-grid img:hover{
+
+    transform:
+
+    scale(1.06)
+
+    rotate(-2deg);
+
+}
+
+#toEnding{
+
+    margin-top:60px;
+
+}
+
+/* ===========================
+   LIGHTBOX
+=========================== */
+
+#lightbox{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.92);
+
+    z-index:99999;
+
+}
+
+#lightbox img{
+
+    max-width:90%;
+
+    max-height:90%;
+
+    border-radius:15px;
+
+    box-shadow:
+
+    0 20px 60px rgba(255,255,255,.2);
+
+    animation:zoom .35s;
+
+}
+
+#closeLightbox{
+
+    position:absolute;
+
+    top:25px;
+
+    right:40px;
+
+    color:white;
+
+    font-size:55px;
+
+    cursor:pointer;
+
+}
+
+@keyframes zoom{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.75);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}/* =====================================================
+   HAPPY BIRTHDAY OCAA
+   STYLE.CSS
+   PART 3 / 3
+===================================================== */
+
+/* ===========================
+   ENDING
+=========================== */
+
+#ending{
+
+    text-align:center;
+
+}
+
+#ending h2{
+
+    font-size:52px;
+
+    margin-bottom:40px;
+
+}
+
+#ending p{
+
+    max-width:850px;
+
+    font-size:24px;
+
+    line-height:2;
+
+    opacity:.9;
+
+}
+
+#ending h3{
+
+    margin-top:70px;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:60px;
+
+    color:#ffd7ea;
+
+    text-shadow:0 0 25px hotpink;
+
+}
+
+/* ===========================
+   FLOATING HEART
+=========================== */
+
+.heart{
+
+    position:fixed;
+
+    pointer-events:none;
+
+    z-index:999999;
+
+    font-size:22px;
+
+    animation:heartFly 1.8s linear forwards;
+
+}
+
+@keyframes heartFly{
+
+    0%{
+
+        opacity:1;
+
+        transform:translateY(0) scale(.5);
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        transform:translateY(-180px) scale(1.8);
+
+    }
+
+}
+
+/* ===========================
+   COUNTDOWN
+=========================== */
+
+#countdown{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#050816;
+
+    z-index:999999;
+
+}
+
+#countText{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:180px;
+
+    color:#ffd7ea;
+
+    text-shadow:0 0 40px hotpink;
+
+    animation:zoomCount 1s;
+
+}
+
+@keyframes zoomCount{
+
+    from{
+
+        transform:scale(.4);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/* ===========================
+   PARTICLES
+=========================== */
+
+#particles{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:-4;
+
+}
+
+/* ===========================
+   SAKURA
+=========================== */
+
+.sakura{
+
+    position:fixed;
+
+    top:-40px;
+
+    pointer-events:none;
+
+    z-index:-1;
+
+    user-select:none;
+
+    animation-name:sakuraFall;
+
+    animation-timing-function:linear;
+
+    animation-iteration-count:infinite;
+
+}
+
+@keyframes sakuraFall{
+
+    from{
+
+        transform:translateY(-50px) rotate(0deg);
+
+    }
+
+    to{
+
+        transform:translateY(110vh) rotate(720deg);
+
+    }
+
+}
+
+/* ===========================
+   BUTTON SPACING
+=========================== */
+
+#nextStory,
+#openLetter,
+#nextBtn,
+#toGallery,
+#toEnding{
+
+    margin-top:50px;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    section{
+
+        padding:70px 25px;
+
+    }
+
+    #hero h1{
+
+        font-size:78px;
+
+    }
+
+    #hero h3{
+
+        font-size:22px;
+
+    }
+
+    #heroPhoto{
+
+        width:190px;
+
+        height:190px;
+
+    }
+
+    .intro{
+
+        font-size:24px;
+
+    }
+
+    .letter-card{
+
+        padding:35px;
+
+    }
+
+    .letter-card h2{
+
+        font-size:46px;
+
+    }
+
+    #typingText{
+
+        font-size:18px;
+
+    }
+
+    #timeline h2,
+
+    #gallery h2,
+
+    #ending h2{
+
+        font-size:38px;
+
+    }
+
+    .card h3{
+
+        font-size:24px;
+
+    }
+
+    .card p{
+
+        font-size:17px;
+
+    }
+
+    #ending p{
+
+        font-size:20px;
+
+    }
+
+    #ending h3{
+
+        font-size:44px;
+
+    }
+
+    #countText{
+
+        font-size:120px;
+
+    }
+
+    button{
+
+        width:100%;
+
+        max-width:320px;
+
+        font-size:18px;
+
+        padding:16px 30px;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    #moon{
+
+        width:120px;
+
+        height:120px;
+
+        right:25px;
+
+        top:25px;
+
+    }
+
+    #hero h1{
+
+        font-size:58px;
+
+    }
+
+    .date{
+
+        font-size:20px;
+
+    }
+
+    .subtitle{
+
+        font-size:18px;
+
+    }
+
+    #heroPhoto{
+
+        width:160px;
+
+        height:160px;
+
+    }
+
+    #countText{
+
+        font-size:90px;
+
+    }
+
+}
